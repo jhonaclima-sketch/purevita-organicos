@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="PureVita Orgânicos — alimentos, bebidas e cuidados naturais com entrega em Ponta Grossa.">
+<link rel="icon" href="data:,">
+<title>PureVita Orgânicos — Escolha o natural, viva melhor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">🌿 Frete grátis em pedidos acima de <b>R$ 150</b> · Use o cupom <b>PURE10</b> e ganhe 10% OFF</div>
+
+<header>
+  <div class="wrap head">
+    <a class="logo" href="#inicio"><span class="logo-mark">🌱</span><span><strong>PureVita</strong><small>Orgânicos</small></span></a>
+    <button class="burger" id="burger" aria-label="Abrir menu">☰</button>
+    <nav class="main" id="nav">
+      <a href="#categorias">Categorias</a><a href="#loja">Loja</a><a href="#clube">Clube da Cesta</a>
+      <a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+    </nav>
+    <button class="cart-btn" id="openCart">🛒 Carrinho <span class="cart-count" id="cartCount">0</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <section class="hero">
+    <span class="leaf" style="left:4%;top:70px">🍃</span>
+    <span class="leaf" style="left:44%;top:36px;animation-delay:2s">🌿</span>
+    <span class="leaf" style="right:5%;bottom:90px;animation-delay:4s">🍃</span>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Bondade da natureza · desde 2018</p>
+        <h1>Escolha o <em>natural,</em><br>viva melhor.</h1>
+        <p>Alimentos orgânicos certificados, bebidas, cuidados pessoais e bem-estar — colhidos de produtores locais e entregues fresquinhos na sua casa em Ponta Grossa.</p>
+        <div class="hero-cta">
+          <a class="btn btn-green" href="#loja">Comprar agora →</a>
+          <a class="btn btn-ghost" href="#clube">Montar minha cesta</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof"><b><span data-count="12">0</span> mil+</b><span>clientes felizes</span></div>
+          <div class="proof"><b><span data-count="480">0</span>+</b><span>produtos naturais</span></div>
+          <div class="proof"><b>4,9 ★</b><span>avaliação média</span></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <div class="frame"><img src="hero.jpg" alt="Cesta de vime cheia de legumes orgânicos frescos"></div>
+        <div class="badge-float bf1"><span class="ic">🥕</span><span>Colhido hoje<small>de produtores locais</small></span></div>
+        <div class="badge-float bf2"><span class="ic">🚚</span><span>Entrega no mesmo dia<small>pedidos até às 15h</small></span></div>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+  </section>
+
+  <!-- CATEGORIAS -->
+  <section class="section" id="categorias" style="padding-bottom:20px">
+    <div class="wrap">
+      <p class="eyebrow reveal">Navegue por categoria</p>
+      <h2 class="reveal">Tudo que a natureza <em>oferece</em></h2>
+      <div class="cats" id="cats"></div>
+    </div>
+  </section>
+
+  <!-- LOJA -->
+  <section class="section shop" id="loja">
+    <div class="wrap">
+      <div class="shop-head">
+        <div>
+          <p class="eyebrow reveal">Mais vendidos</p>
+          <h2 class="reveal">Favoritos da <em>semana</em></h2>
+        </div>
+        <p class="lead reveal">Toque em um produto para ver os detalhes, monte seu carrinho e finalize pelo WhatsApp. Preços de exemplo.</p>
+      </div>
+      <div class="tools">
+        <label class="search">🔍 <input id="search" type="search" placeholder="Buscar mel, chá, quinoa…" aria-label="Buscar produtos"></label>
+        <select id="sort" aria-label="Ordenar produtos">
+          <option value="relevancia">Mais relevantes</option>
+          <option value="menor">Menor preço</option>
+          <option value="maior">Maior preço</option>
+          <option value="nome">Nome (A–Z)</option>
+        </select>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- CLUBE DA CESTA -->
+  <section class="section club" id="clube">
+    <div class="wrap club-grid">
+      <div class="club-img reveal"><img src="legumes.jpg" alt="Legumes orgânicos coloridos vistos de cima sobre mesa de madeira"></div>
+      <div>
+        <p class="eyebrow reveal" style="color:var(--lime)">Clube da Cesta PureVita</p>
+        <h2 class="reveal">Sua feira orgânica, <em>sem sair de casa</em></h2>
+        <p class="lead reveal">Monte a cesta do seu jeito: escolha o tamanho, a frequência e os extras. A gente colhe, separa e entrega — você só aproveita.</p>
+        <div class="plan-box reveal">
+          <h3>Monte a sua cesta</h3>
+          <p class="opt-label">Tamanho</p>
+          <div class="opt-row" id="planSize">
+            <button class="opt" data-price="69.9" data-name="Cesta Pequena (5 kg)">Pequena · 5 kg</button>
+            <button class="opt active" data-price="99.9" data-name="Cesta Média (8 kg)">Média · 8 kg</button>
+            <button class="opt" data-price="139.9" data-name="Cesta Família (12 kg)">Família · 12 kg</button>
+          </div>
+          <p class="opt-label">Frequência</p>
+          <div class="opt-row" id="planFreq">
+            <button class="opt active" data-name="semanal" data-mult="1">Toda semana</button>
+            <button class="opt" data-name="quinzenal" data-mult="1">A cada 15 dias</button>
+            <button class="opt" data-name="mensal" data-mult="1">Uma vez no mês</button>
+          </div>
+          <p class="opt-label">Extras (toque para adicionar)</p>
+          <div class="opt-row" id="planExtras">
+            <button class="opt extra" data-price="18" data-name="ovos caipiras (12 un)">🥚 Ovos caipiras +R$ 18</button>
+            <button class="opt extra" data-price="24" data-name="mel orgânico 300 g">🍯 Mel +R$ 24</button>
+            <button class="opt extra" data-price="16" data-name="pão artesanal">🍞 Pão artesanal +R$ 16</button>
+            <button class="opt extra" data-price="21" data-name="flores da estação">💐 Flores +R$ 21</button>
+          </div>
+          <div class="plan-total">
+            <div><b id="planPrice">R$ 99,90</b><span id="planDesc">por entrega · frete grátis no clube</span></div>
+            <button class="btn btn-white" id="addPlan">Adicionar ao carrinho</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALORES -->
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow reveal">Nossos valores</p>
+      <h2 class="reveal">Bom para você, <em>bom para o planeta</em></h2>
+      <div class="values">
+        <article class="value reveal"><div class="ic">🌱</div><h3>100% orgânico</h3><p>Sem agrotóxicos, sem transgênicos e com certificação de origem em cada lote que chega à loja.</p></article>
+        <article class="value reveal"><div class="ic">🤝</div><h3>Produtor local</h3><p>Compramos direto de 38 famílias agricultoras dos Campos Gerais, pagando preço justo pela colheita.</p></article>
+        <article class="value reveal"><div class="ic">♻️</div><h3>Embalagem viva</h3><p>Caixas retornáveis, sacolas compostáveis e nada de plástico de uso único nas entregas.</p></article>
+        <article class="value reveal"><div class="ic">🚚</div><h3>Entrega rápida</h3><p>Pediu até às 15h, recebe hoje. Frota elétrica e rotas otimizadas em toda Ponta Grossa.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre" style="padding-top:10px">
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow reveal">Nossa história</p>
+        <h2 class="reveal">Da horta da família <em>para a sua mesa</em></h2>
+        <p class="lead reveal">A PureVita nasceu em 2018 numa pequena horta em Ponta Grossa. Hoje somos a loja de orgânicos mais querida da cidade — sem perder o cuidado de quem colhe cada folha à mão.</p>
+        <ul class="checks reveal">
+          <li><span class="ck">✓</span> Certificação orgânica auditada todos os anos</li>
+          <li><span class="ck">✓</span> Rastreabilidade: saiba de qual sítio veio seu alimento</li>
+          <li><span class="ck">✓</span> Troca garantida se algo não chegar fresquinho</li>
+          <li><span class="ck">✓</span> Loja física com degustação aos sábados</li>
+        </ul>
+        <a class="btn btn-green reveal" href="#contato">Venha nos visitar</a>
+      </div>
+      <div class="about-img reveal"><img src="fazenda.jpg" alt="Mãos de agricultor segurando tomates recém-colhidos sobre caixa de legumes"></div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="section testi">
+    <div class="wrap">
+      <p class="eyebrow reveal" style="text-align:center">Quem compra, recomenda</p>
+      <h2 class="reveal" style="text-align:center">Clientes que <em>vivem melhor</em></h2>
+      <div class="testi-card reveal">
+        <div class="stars" style="font-size:1.15rem">★★★★★</div>
+        <blockquote id="testiText"></blockquote>
+        <div class="avatar" id="testiAvatar"></div>
+        <b id="testiName"></b><br><span style="color:var(--muted);font-size:.9rem" id="testiRole"></span>
+        <div class="testi-nav" id="testiDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow reveal" style="text-align:center">Perguntas frequentes</p>
+      <h2 class="reveal" style="text-align:center">Tire suas <em>dúvidas</em></h2>
+      <div class="faq" id="faq"></div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section" id="contato" style="padding-top:10px">
+    <div class="wrap">
+      <p class="eyebrow reveal">Fale com a gente</p>
+      <h2 class="reveal">Visite a loja ou <em>peça pelo WhatsApp</em></h2>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <h3>PureVita Ponta Grossa</h3>
+          <p>Loja física, delivery e retirada no balcão. Endereço e telefone de exemplo — troque pelos reais quando for publicar.</p>
+          <div class="contact-lines">
+            <span>📍 Rua das Hortênsias, 480 — Centro, Ponta Grossa · PR</span>
+            <span>🕗 Seg a Sáb · 8h às 19h &nbsp;|&nbsp; Dom · 8h às 12h</span>
+            <span>📞 (42) 99999-9999</span>
+          </div>
+          <div style="display:flex;gap:11px;flex-wrap:wrap">
+            <a class="btn btn-white" href="https://wa.me/5542999999999?text=Ol%C3%A1!%20Quero%20conhecer%20os%20produtos%20org%C3%A2nicos%20da%20PureVita." target="_blank" rel="noopener">💬 WhatsApp</a>
+            <a class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.4)" href="https://www.google.com/maps/search/?api=1&query=Ponta+Grossa+PR" target="_blank" rel="noopener">📍 Ver no mapa</a>
+          </div>
+        </div>
+        <div class="news-card reveal">
+          <h3>Clube de ofertas 🌿</h3>
+          <p>Receba toda semana a lista da colheita, receitas e cupons exclusivos direto no seu WhatsApp.</p>
+          <form id="newsForm">
+            <input class="field" id="newsName" placeholder="Seu nome" autocomplete="name">
+            <input class="field" id="newsPhone" placeholder="Seu WhatsApp (42) 9 9999-9999" inputmode="tel" autocomplete="tel">
+            <button class="btn btn-green" type="submit" style="width:100%">Quero receber as ofertas</button>
+          </form>
+          <p id="newsMsg" style="font-weight:700;color:var(--green);margin:14px 0 0"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#inicio"><span class="logo-mark">🌱</span><span><strong style="color:#fff">PureVita</strong><small>Orgânicos</small></span></a>
+        <p style="max-width:320px;line-height:1.7">Bondade da natureza, da horta para a sua mesa, todos os dias.</p>
+      </div>
+      <div class="foot-links">
+        <a href="#categorias">Categorias</a><a href="#loja">Loja</a><a href="#clube">Clube da Cesta</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+      </div>
+    </div>
+    <div class="copy"><span>© 2026 PureVita Orgânicos · Ponta Grossa — PR</span><span>Preços, endereço e WhatsApp de exemplo.</span></div>
+  </div>
+</footer>
+
+<!-- MODAL PRODUTO -->
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box" style="position:relative">
+    <button class="close-x" id="closeModal" aria-label="Fechar">✕</button>
+    <div class="m-img"><img id="mImg" src="hero.jpg" alt="Produto PureVita"></div>
+    <div class="m-body">
+      <span class="cat-name" id="mCat" style="font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green2)"></span>
+      <h3 id="mName"></h3>
+      <div class="stars" id="mStars"></div>
+      <p id="mDesc"></p>
+      <ul class="benefits" id="mBenefits"></ul>
+      <div class="price-row"><span class="price" id="mPrice"></span><span class="old" id="mOld"></span><span class="unit" id="mUnit"></span></div>
+      <div class="m-actions">
+        <span class="qty"><button id="mMinus" aria-label="Diminuir">−</button><b id="mQty">1</b><button id="mPlus" aria-label="Aumentar">+</button></span>
+        <button class="btn btn-green" id="mAdd" style="flex:1">Adicionar ao carrinho</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CARRINHO -->
+<aside class="drawer" id="drawer" aria-label="Carrinho de compras">
+  <div class="drawer-head">
+    <h3>Seu carrinho 🧺</h3>
+    <button class="close-x" id="closeCart" style="position:static;box-shadow:none;border:1px solid var(--line)" aria-label="Fechar carrinho">✕</button>
+  </div>
+  <div class="drawer-body">
+    <div class="freebar" id="freebar"></div>
+    <div id="cartItems"></div>
+  </div>
+  <div class="drawer-foot">
+    <div class="coupon">
+      <input id="coupon" placeholder="Cupom (tente PURE10)" aria-label="Cupom de desconto">
+      <button id="applyCoupon">Aplicar</button>
+    </div>
+    <div class="totals" id="totals"></div>
+    <div class="checkout-fields" id="checkoutFields">
+      <input class="field" id="ckName" placeholder="Seu nome" autocomplete="name">
+      <input class="field" id="ckAddress" placeholder="Endereço de entrega (rua, número, bairro)" autocomplete="street-address">
+      <select class="field" id="ckPay">
+        <option>Pix</option><option>Cartão na entrega</option><option>Dinheiro</option>
+      </select>
+    </div>
+    <button class="wpp-btn" id="checkoutBtn">Finalizar pedido</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
